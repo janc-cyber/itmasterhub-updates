@@ -1,32 +1,32 @@
 {
-  "version": "9.8.0",
-  "notas": "Release v9.8.0",
-  "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.8.0/IT-Master-Hub-Portable-9.8.0.exe",
-  "sha256": "a57dfbff4f3885b026e63c4f731a174140d4997abb2c2efeaa87ff10a0129678",
-  "firma": "qj9ISNKSOFND/mkf80Whrq8C0XnaMDqBGntNvgWY1eH3A2CmAuMYTL0XoNwQZUnKgbZCSrOzJU61NcqonYLfAw==",
+  "version": "9.7.1",
+  "notas": "Release v9.7.1",
+  "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.7.1/IT-Master-Hub-Portable-9.7.1.exe",
+  "sha256": "c133d7c7eb18089e18357f0c0be1e70d69f33ba6441cc021967f2e8f80d2add3",
+  "firma": "llu+qavVkYVT0FvdGzyBTxi/T8kCK6rpfNKINDqy5De0+V0eyPGp7R0ecZgunNlke6hkuOpv++/Vu5Qp+ciKCQ==",
   "artefactos": {
     "portable": {
-      "nombre": "IT-Master-Hub-Portable-9.8.0.exe",
-      "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.8.0/IT-Master-Hub-Portable-9.8.0.exe",
-      "sha256": "a57dfbff4f3885b026e63c4f731a174140d4997abb2c2efeaa87ff10a0129678",
-      "firma": "qj9ISNKSOFND/mkf80Whrq8C0XnaMDqBGntNvgWY1eH3A2CmAuMYTL0XoNwQZUnKgbZCSrOzJU61NcqonYLfAw==",
-      "bytes": 343350630
+      "nombre": "IT-Master-Hub-Portable-9.7.1.exe",
+      "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.7.1/IT-Master-Hub-Portable-9.7.1.exe",
+      "sha256": "c133d7c7eb18089e18357f0c0be1e70d69f33ba6441cc021967f2e8f80d2add3",
+      "firma": "llu+qavVkYVT0FvdGzyBTxi/T8kCK6rpfNKINDqy5De0+V0eyPGp7R0ecZgunNlke6hkuOpv++/Vu5Qp+ciKCQ==",
+      "bytes": 362092249
     },
     "instalador": {
-      "nombre": "IT-Master-Hub-Instalador-9.8.0.exe",
-      "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.8.0/IT-Master-Hub-Instalador-9.8.0.exe",
-      "sha256": "ab0753b434485382a173901cfb2fda013667fd382701f687cbb47a23d2733dd8",
-      "firma": "2Akn8hJAIj5CTrFDxedT6cH0qjA1TLCMAcibCKMnCFG/B+uZVkRFaNLsVU/dsKYCzkTUnQ8mH3HeJYOJrDJVDA==",
-      "bytes": 370227489,
+      "nombre": "IT-Master-Hub-Instalador-9.7.1.exe",
+      "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.7.1/IT-Master-Hub-Instalador-9.7.1.exe",
+      "sha256": "85341e7d24e4bf88aabd50ca68f8ca2711664bd7fb770482669e356c7b605b7d",
+      "firma": "C+qzrn6ZmyDDHyYpVIliXp5UUsyMi5keo+jGhrdMvJzF9fFNMS7kUZLNn/Cr5ELhv5KFUZbt7RgFXSCuU0QfAQ==",
+      "bytes": 388969113,
       "requiereAdmin": false,
-      "urlZip": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.8.0/IT-Master-Hub-Instalador-9.8.0.zip"
+      "urlZip": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.7.1/IT-Master-Hub-Instalador-9.7.1.zip"
     },
     "recursos": {
-      "nombre": "IT-Master-Hub-Recursos-9.8.0.zip",
-      "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.8.0/IT-Master-Hub-Recursos-9.8.0.zip",
-      "sha256": "e2dc2527e465d99f4b72a4b342001ea9ccc21d4038d9f17b5b7afeb2cef1a4ca",
-      "firma": "8/usfLu7TAMaLuVNE7Kh3G/zWTWX7WT+yWJ1/gETHIlYneEZIa+SWUq/veQMposXd7XWb+F7udNdzBanWco3AA==",
-      "bytes": 425317028
+      "nombre": "IT-Master-Hub-Recursos-9.7.1.zip",
+      "url": "https://github.com/janc-cyber/itmasterhub-updates/releases/download/v9.7.1/IT-Master-Hub-Recursos-9.7.1.zip",
+      "sha256": "cbb940f4d9d6385d300e68c79194fc5183075f1e1555c3b5d97b8e28fe07b157",
+      "firma": "XxN3uQQuTUXDPmfLnwfZSS+wW8w/W6QiuSBh6F4WPd3c23fTDijv3r+TB29AcTzdx9hGH7R/YTlmj3k+XEATCg==",
+      "bytes": 448513706
     }
   }
 }
